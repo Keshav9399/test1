@@ -1,0 +1,4 @@
+Step 1: Go to github and create a new repository named Test1
+Step 2:Go to Gitbash and navigate to directory test
+Step 3:Copy the HTTP link of test1 in github and paste it to gitbash
+ 
