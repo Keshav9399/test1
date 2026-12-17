@@ -1,4 +1,5 @@
-Step 1: Go to github and create a new repository named Test1
-Step 2:Go to Gitbash and navigate to directory test
-Step 3:Copy the HTTP link of test1 in github and paste it to gitbash
- 
+Step 1: in github create a repo named test
+Step 2: in gitbash create repo test and navigate into it
+Step 3: copy paste the HHTp link from github and clone it to local git bash
+step 4: create notes.txt in cloned local repo
+
